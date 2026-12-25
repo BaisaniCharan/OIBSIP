@@ -3,3 +3,7 @@
 __pycache__/
 .DS_Store
 *.pyc
+
+# Ignore large fraud detection datasets
+DataAnalytics-L2-FraudDetection/Cleaned_Credit_Card_Fraud_Dataset.csv
+DataAnalytics-L2-FraudDetection/creditcard.csv
